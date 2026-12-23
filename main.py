@@ -2,7 +2,7 @@ import math, struct, zlib
 from pathlib import Path
 
 W = H = 1024
-DETAIL = False
+DETAIL = True
 px = bytearray(W * H * 3)
 
 def setp(x, y, c):
